@@ -4,3 +4,17 @@
 # OS
 .DS_Store
 Thumbs.db
+
+# EZPM
+build/
+build.project.json
+
+# Rojo
+*sourcemap.json
+
+# Selene
+roblox.yml
+
+# Wally
+Packages/
+ServerPackages/

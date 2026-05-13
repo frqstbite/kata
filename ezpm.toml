@@ -1,0 +1,19 @@
+[project]
+name = "kata"
+
+[paths]
+src = "src"
+darklua_build = "build"
+
+[display]
+file_changes = true
+docs_enabled = false
+logs_enabled = true
+check_updates = true
+
+[aliases]
+Client = "src/client/"
+Packages = "Packages/"
+Server = "src/server/"
+ServerPackages = "ServerPackages/"
+Shared = "src/shared/"

@@ -1,0 +1,6 @@
+pre-commit:
+  jobs:
+    - run: "ezpm lint"
+pre-push:
+  jobs:
+    - run: "ezpm check"

@@ -1,0 +1,9 @@
+{
+  "aliases": {
+    "Client": "src/client/",
+    "Packages": "Packages/",
+    "Server": "src/server/",
+    "ServerPackages": "ServerPackages/",
+    "Shared": "src/shared/"
+  }
+}
